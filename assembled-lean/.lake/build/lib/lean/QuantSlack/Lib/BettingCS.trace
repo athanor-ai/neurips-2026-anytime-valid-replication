@@ -1,0 +1,63 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["82e63b0dc64b061d.olean"],
+  "i": "ca41a8e6786b4da6.ilean",
+  "c": "23c36aa977911353.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/Cli/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/batteries/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/Qq/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/aesop/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/plausible/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean /home/aidayang/.elan/toolchains/leanprover--lean4---v4.28.0/bin/lean /home/aidayang/neurips-2026-anytime-valid/assembled-lean/QuantSlack/Lib/BettingCS.lean -o /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean/QuantSlack/Lib/BettingCS.olean -i /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean/QuantSlack/Lib/BettingCS.ilean -c /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/ir/QuantSlack/Lib/BettingCS.c --setup /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/ir/QuantSlack/Lib/BettingCS.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "QuantSlack/Lib/BettingCS.lean:28:5: unused variable `σ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/BettingCS.lean:28:31: unused variable `ξ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/BettingCS.lean:82:17: unused variable `halpha`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/BettingCS.lean:115:5: unused variable `h_xi_adapted`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/BettingCS.lean:116:5: unused variable `h_integrable`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/BettingCS.lean:117:5: unused variable `h_wealth_integrable`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/BettingCS.lean:118:5: unused variable `h_zero_mean`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"}],
+ "inputs":
+ [["QuantSlack.Lib.BettingCS:deps",
+   [["deps",
+     [["QuantSlack/QuantSlack:extraDep",
+       [["@QuantSlack:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["Mathlib transitive imports (legacy)", "8fd896a9b3011bd6"],
+        ["Mathlib:importAllArts", "8fc2a9ec06d95bdc"],
+        ["QuantSlack.Lib.Basic transitive imports (legacy)",
+         "12c1ba7185138d42"],
+        ["QuantSlack.Lib.Basic:importAllArts", "68282292bff2514a"],
+        ["QuantSlack.Lib.StoppingRule transitive imports (legacy)",
+         "c05d9985a45a6f59"],
+        ["QuantSlack.Lib.StoppingRule:importAllArts", "2ddde4bdf097b231"],
+        ["QuantSlack.Lib.BettingStrategy transitive imports (legacy)",
+         "c05d9985a45a6f59"],
+        ["QuantSlack.Lib.BettingStrategy:importAllArts", "454bb8b769cc19b5"],
+        ["QuantSlack.Lib.SubGaussianMG transitive imports (legacy)",
+         "12c1ba7185138d42"],
+        ["QuantSlack.Lib.SubGaussianMG:importAllArts", "4b6dadf3d47b2f93"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.28.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+   "a96bc04a2e5e9630"],
+  ["/home/aidayang/neurips-2026-anytime-valid/assembled-lean/QuantSlack/Lib/BettingCS.lean",
+   "0d1dc9649b53dbd1"],
+  ["options", "00000000000006bb"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "780c79bbdd5255d7"}

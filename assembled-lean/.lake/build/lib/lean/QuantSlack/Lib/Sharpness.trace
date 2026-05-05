@@ -1,0 +1,75 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["fafd2a6f0682f2df.olean"],
+  "i": "6cd08a6fa6be3b7b.ilean",
+  "c": "1759469bb984084c.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/Cli/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/batteries/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/Qq/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/aesop/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/plausible/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean /home/aidayang/.elan/toolchains/leanprover--lean4---v4.28.0/bin/lean /home/aidayang/neurips-2026-anytime-valid/assembled-lean/QuantSlack/Lib/Sharpness.lean -o /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean/QuantSlack/Lib/Sharpness.olean -i /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean/QuantSlack/Lib/Sharpness.ilean -c /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/ir/QuantSlack/Lib/Sharpness.c --setup /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/ir/QuantSlack/Lib/Sharpness.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:40:13: unused variable `hb`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:40:34: unused variable `hs`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:40:59: unused variable `hσ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:55:13: unused variable `hb`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:55:34: unused variable `hs`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:55:59: unused variable `hσ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:69:13: unused variable `hb`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:69:34: unused variable `hs`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:69:59: unused variable `hσ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:82:13: unused variable `hb`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:82:34: unused variable `hs`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/Sharpness.lean:82:59: unused variable `hσ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"}],
+ "inputs":
+ [["QuantSlack.Lib.Sharpness:deps",
+   [["deps",
+     [["QuantSlack/QuantSlack:extraDep",
+       [["@QuantSlack:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["Mathlib transitive imports (legacy)", "8fd896a9b3011bd6"],
+        ["Mathlib:importAllArts", "8fc2a9ec06d95bdc"],
+        ["QuantSlack.Lib.Basic transitive imports (legacy)",
+         "12c1ba7185138d42"],
+        ["QuantSlack.Lib.Basic:importAllArts", "68282292bff2514a"],
+        ["QuantSlack.Lib.Quantization transitive imports (legacy)",
+         "c05d9985a45a6f59"],
+        ["QuantSlack.Lib.Quantization:importAllArts", "5b1a4353445233a1"],
+        ["QuantSlack.Lib.SubGaussianMG transitive imports (legacy)",
+         "12c1ba7185138d42"],
+        ["QuantSlack.Lib.SubGaussianMG:importAllArts", "4b6dadf3d47b2f93"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.28.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+   "a96bc04a2e5e9630"],
+  ["/home/aidayang/neurips-2026-anytime-valid/assembled-lean/QuantSlack/Lib/Sharpness.lean",
+   "86ba0a8a3416dc90"],
+  ["options", "00000000000006bb"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "ea58e0b6d8c7a8d1"}

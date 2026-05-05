@@ -1,0 +1,4 @@
+-- Fleet axiom audit — gemini × equivalence_break_at_finite_precision. Auto-generated.
+import Kairos.Stats.Scratch.Fleet.Gemini_equivalence_break_at_finite_precision.equivalence_break_at_finite_precision
+
+#print axioms Kairos.Stats.Scratch.Fleet.Gemini_equivalence_break_at_finite_precision.equivalence_break_at_finite_precision_test

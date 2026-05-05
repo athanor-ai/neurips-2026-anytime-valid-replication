@@ -1,0 +1,6 @@
+import Kairos.Stats.NewTargetsStubs
+import Mathlib
+
+open Kairos.Stats
+
+theorem etaHR_monotone_test (b₁ b₂ : ℕ) (h : b₁ ≤ b₂) : etaHR b₁ ≤ etaHR b₂ := lean4theoremetaHR_monotone_test(bb:)(h:bb):etaHRbetaHRb:=byunfoldetaHRbetaHRb<;>norm_num<;>simp_all[Real.sqrt_le_sqrt,Real.log_le_log,Real.log_le_log,Real.log_le_log,Real.log_le_log]Ġ<;>norm_num<;>try{linarith}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{exact_mod_castNat.mul_le_mul_right(Real.log2).toNath}Ġ<;>try{

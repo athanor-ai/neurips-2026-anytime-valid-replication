@@ -1,0 +1,57 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["1294606757f62a46.olean"],
+  "i": "7f0b14b78c354a37.ilean",
+  "c": "9194d1f17bd39f35.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/Cli/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/batteries/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/Qq/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/aesop/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/plausible/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean /home/aidayang/.elan/toolchains/leanprover--lean4---v4.28.0/bin/lean /home/aidayang/neurips-2026-anytime-valid/assembled-lean/QuantSlack/Lib/PhiTransform.lean -o /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean/QuantSlack/Lib/PhiTransform.olean -i /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/lib/lean/QuantSlack/Lib/PhiTransform.ilean -c /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/ir/QuantSlack/Lib/PhiTransform.c --setup /home/aidayang/neurips-2026-anytime-valid/assembled-lean/.lake/build/ir/QuantSlack/Lib/PhiTransform.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "QuantSlack/Lib/PhiTransform.lean:79:17: unused variable `hσ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/PhiTransform.lean:100:13: unused variable `hb`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/PhiTransform.lean:174:17: unused variable `hσ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/PhiTransform.lean:193:13: unused variable `hb`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/PhiTransform.lean:266:17: unused variable `hσ`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"},
+  {"message":
+   "QuantSlack/Lib/PhiTransform.lean:283:13: unused variable `hb`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "level": "warning"}],
+ "inputs":
+ [["QuantSlack.Lib.PhiTransform:deps",
+   [["deps",
+     [["QuantSlack/QuantSlack:extraDep",
+       [["@QuantSlack:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["Mathlib transitive imports (legacy)", "8fd896a9b3011bd6"],
+        ["Mathlib:importAllArts", "8fc2a9ec06d95bdc"],
+        ["QuantSlack.Lib.Basic transitive imports (legacy)",
+         "12c1ba7185138d42"],
+        ["QuantSlack.Lib.Basic:importAllArts", "68282292bff2514a"],
+        ["QuantSlack.Lib.SubGaussianMG transitive imports (legacy)",
+         "12c1ba7185138d42"],
+        ["QuantSlack.Lib.SubGaussianMG:importAllArts", "4b6dadf3d47b2f93"],
+        ["QuantSlack.Lib.HowardRamdasCS transitive imports (legacy)",
+         "c16ba89930eb7b78"],
+        ["QuantSlack.Lib.HowardRamdasCS:importAllArts", "4012c68992294814"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.28.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+   "a96bc04a2e5e9630"],
+  ["/home/aidayang/neurips-2026-anytime-valid/assembled-lean/QuantSlack/Lib/PhiTransform.lean",
+   "d96fed62727436dd"],
+  ["options", "00000000000006bb"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "fc4ba1260c866eed"}

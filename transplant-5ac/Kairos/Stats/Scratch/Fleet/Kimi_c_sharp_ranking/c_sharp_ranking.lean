@@ -1,0 +1,13 @@
+-- Fleet scratch — kimi × c_sharp_ranking. Auto-generated.
+import Mathlib
+import Kairos.Stats.MatchingConstants
+
+
+namespace Kairos.Stats.Scratch.Fleet.Kimi_c_sharp_ranking
+open Kairos.Stats
+open scoped Classical
+
+theorem c_sharp_ranking_test : c_aCS_sharp ≤ c_vector_sharp := by
+  
+
+end Kairos.Stats.Scratch.Fleet.Kimi_c_sharp_ranking
