@@ -1,28 +1,37 @@
-# neurips-2026-anytime-valid
+# Replication package — Sharp quantization slack rates for anytime-valid confidence sequences
 
-NeurIPS 2026 submission:
-**"Deployable anytime-valid inference: machine-checked
-implementations with Kairos"**
+NeurIPS 2026 submission.
 
-Bridges the Howard--Ramdas--McAuliffe--Sekhon 2021 real-arithmetic
-coverage theorem to a bit-precise deployed implementation. Verified
-by three independent back-ends: a Lean 4 proof against mathlib (see
-`lean/HowardBridge/`), an EBMC $k$-induction discharge of the
-SystemVerilog encoding (see `sv/`), and a Dafny SMT cross-check
-(see `dafny/`). Empirical validation via Hypothesis PBT lives under
-`tests/`.
-
-Tracks **ATH-458**. The current Lean scaffold (3/5 lemmas closed
-directly, 2 residuals shipped to Aristotle) was ported from
-`asabi/neurips-howard-bridge-scaffold` in the
-`credit-assignment-formal-bench` repo.
-
-## Build
+## One command
 
 ```bash
-bash build.sh          # pdflatex x3 + bibtex + paper_lint
+bash reproduce.sh
 ```
 
-Requires TeX Live with `texlive-latex-extra`, `texlive-science`, and
-the athanor-builder `paper_lint` kit (set `PAPER_LINT_KIT` or clone
-athanor-builder next to this repo).
+Reproduces all figures and numerical results in the paper (~30 min, 4 CPUs).
+
+## Requirements
+
+- Python 3.10+ with `torch`, `numpy`, `matplotlib`, `scipy`
+- Lean 4 via [elan](https://github.com/leanprover/elan)
+
+## What gets reproduced
+
+| Step | Output | Paper location |
+|------|--------|----------------|
+| Lean axiom audit | `lean/` builds clean | §3, Appendix B |
+| Precision sweep | `experiments/precision_sweep/results/` | Table 2, Fig 2, Fig 3 |
+| Trial replays | `experiments/figures/` | Fig 4 (STAMPEDE, I-SPY2, REMAP-CAP) |
+| Sensitivity sweep | `experiments/figures/` | Fig 6 |
+
+## Structure
+
+```
+lean/          QuantSlack Lean 4 library (axiom-clean proofs)
+experiments/   Python simulation scripts and cached results
+  precision_sweep/   Monte Carlo precision sweep
+  trial_stampede.py  STAMPEDE adaptive trial replay
+  trial_ispy2.py     I-SPY2 adaptive trial replay
+  trial_remap_cap.py REMAP-CAP adaptive trial replay
+  sensitivity_sweep.py  s-sweep for equivalence-breaking figure
+```
