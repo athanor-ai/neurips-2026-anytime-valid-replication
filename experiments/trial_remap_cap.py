@@ -74,7 +74,7 @@ Precisions:
   fp16  : s=10
   int8  : s=4 (fractional scale after dequantization)
 
-Author: asabi (cto) for NeurIPS 2026 anytime-valid paper.
+Author: Anonymous.
 """
 
 from __future__ import annotations

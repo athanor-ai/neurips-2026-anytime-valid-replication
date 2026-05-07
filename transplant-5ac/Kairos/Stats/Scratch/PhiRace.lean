@@ -1,11 +1,11 @@
 /-
 ATH-510 DSPv2-race scratch for `phi_transform_hr_admissible`.
 Self-contained: avoids `Kairos.Stats.Quantization` which has an unrelated
-compile error at HEAD=bcd22a3 (asabi's live in-flight repo).
+compile error at HEAD=bcd22a3 (the live in-flight repo).
 
 Imports only SubGaussianMG (for exp_process_is_supermartingale, ville_supermartingale,
 SubGaussianMG structure) + Mathlib. `phiTilt` / `phiProcess` are re-defined locally
-so this scratch builds without touching asabi's live files.
+so this scratch builds without touching the live files.
 -/
 
 import Mathlib
